@@ -29,5 +29,5 @@ Página de presentación de nuestra wiki donde iremos actualizando nuestros avan
 * [Video H4](https://youtu.be/Xl4HOc7MNns)
 
 **Entrega 5 (05/06/2023):**
-* [Prototipo](Prototipo)
+* [Prototipo](Prototipo2)
 
