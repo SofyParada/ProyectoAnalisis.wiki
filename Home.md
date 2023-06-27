@@ -33,4 +33,4 @@ Página de presentación de nuestra wiki donde iremos actualizando nuestros avan
 
 **Entrega 6 y 7 (27/06/2023):**
 * [Video Final](https://youtu.be/bIXXp2dydjo)
-*[Resultado del proyeto](resultado)
+* [Resultado del proyecto](resultado)
