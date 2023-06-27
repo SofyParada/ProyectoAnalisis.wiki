@@ -32,4 +32,4 @@ Página de presentación de nuestra wiki donde iremos actualizando nuestros avan
 * [Prototipo](Prototipo2)
 
 **Entrega 6 y 7 (27/06/2023):**
-* [Video]()
+* [Video Final](https://youtu.be/bIXXp2dydjo)
