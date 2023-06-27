@@ -1,0 +1,2 @@
+Se considero que la forma en la que esta organizada la pagina de sistema es una éxito ya que cumple con las condiciones del cliente, por lo otro lado también se puede considerar que es un fracaso, ya que no se trabajó con las bases de datos y tampoco se logró implementar las estrategias enseñadas en clases como el uso de contenedores.
+Con respecto a los niveles intermedios, se puede considerar que ´se pueden mejorar algunos detalles irrelevantes en la pagina, como el logo del SAPU o la forma de diseño al gusto del cliente.
